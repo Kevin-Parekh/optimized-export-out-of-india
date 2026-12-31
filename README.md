@@ -1,20 +1,45 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+![Export Growth Landing Page](.github/card.svg)
 
-# Run and deploy your AI Studio app
+# Export Growth Landing Page
 
-This contains everything you need to run your app locally.
+Consultation landing page for Indian exporters.
 
-View your app in AI Studio: https://ai.studio/apps/26f8ea14-72f9-46b3-af32-b8271abc1a4f
+[All projects](https://github.com/Kevin-Parekh/) | [LinkedIn](https://www.linkedin.com/in/kevin-parekh-a425013b2/)
 
-## Run Locally
+## Overview
 
-**Prerequisites:**  Node.js
+A React landing page version for Export Out Of India. The current platform is in [Export-out-of-india](https://github.com/Kevin-Parekh/Export-out-of-india).
 
+## Key Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Problem, solution and roadmap sections
+2. FAQ and testimonials
+3. Consultation request form
+
+## Tech Stack
+
+`React` `TypeScript` `Tailwind CSS` `Motion`
+
+## Skills Learnt
+
+| Area | What this project covers |
+| :-- | :-- |
+| Conversion design | Structuring a page around one action |
+| Frontend | Reusable React sections |
+
+## Getting Started
+
+```bash
+git clone https://github.com/Kevin-Parekh/optimized-export-out-of-india.git
+cd optimized-export-out-of-india
+npm install
+npm run dev
+```
+
+Requires Node.js 18 or newer.
+
+## Author
+
+**Kevin Parekh**, I.T engineer and AI trainer, Bhavnagar, Gujarat, India
+
+[GitHub](https://github.com/Kevin-Parekh) | [LinkedIn](https://www.linkedin.com/in/kevin-parekh-a425013b2/) | [TICL Academy](https://academy.ticl.in)
